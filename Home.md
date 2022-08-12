@@ -1,14 +1,15 @@
-¡Hellooo!
+![Cool-it-jobs](a-cool.png)
 
-These are the cool roles I'm hiring!
+✨ ¡Hellooo! Aquí puedes encontrar tu próximo tech challenge ⤵️✨💛
+
+These are the cool roles I'm hiring:
 
 ON-SITE 🇲🇽🌮 :
 
-[JR PHP Backend Developer](https://github.com/jessysweetav/cool-it-jobs/wiki/) 👩🏻‍💻✨
+[JR PHP Backend Developer](https://github.com/jessysweetav/cool-it-jobs/wiki/JR-PHP-Backend-Developer-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
-[JR iOs Dev](https://github.com/jessysweetav/cool-it-jobs/wiki/) 👩🏻‍💻✨
+[Mid iOs Dev](https://github.com/jessysweetav/cool-it-jobs/wiki/) 👩🏻‍💻✨
 
-[SR iOs Dev](https://github.com/jessysweetav/cool-it-jobs/wiki/) 👩🏻‍💻✨
 
 
 
