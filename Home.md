@@ -19,7 +19,7 @@ REMOTE POSITIONS:
 
 --------------------------------
 ## 💛 Contexto please:
--------------------
+
 ✅ Dentro de cada posición puedes encontrar la info de la cool company a la cuál aplicas y los beneficios que tendrássss. 💸✨
 
 ✅ Mi full time job es con Grupo Coppel, así que la mayoría de posiciones son de esta súper empresa, donde ofrecemos más de 30 prestaciones bien chilas 🤩
