@@ -1,1 +1,42 @@
-Hello
+# ✨ Crack iOs Dev ✨🖥️
+
+### ¿Qué ofertamos?
+____
+
+
+
+
+### ¿Qué harás?
+
+____
+
+### ¿Qué buscamos?
+
+
+____
+
+### About the company that will hire you:
+___
+
+📱 Constantemente trabajando en la transformación digital y en políticas de integración, retención y justa compensación del Talento Tech.
+
+🏃🏻‍♀️ Agile environment. SCRUM.
+
+🏁 Planes de carrera estructurados y personalizados.
+
+📍 5 oficinas corporativas a lo largo del país, entre ellas un Campus Digital, diseñado exclusivamente para Tech Talent, estilo Microsoft/Google offices.
+
+💛 80 años trabajando con el mejor talento en áreas Retail y de transformación, pero integrándonos en la constante innovación. 
+
+💙 Top 5 de E-commerces más visitados a nivel nacional. Más de 1,600 tiendas en México, cientos en desarrollo en LATAM.
+
+🔑 Con áreas específicas de inclusión, salario emocional y diversidades.
+
+
+
+##### El corporativo innombrable (guiño, guiño...) hahaha, acuérdate que por políticas de esta compañia no podemos mencionarla en nuestras vacantes, pero te garantizo que estarás enamoradx de la maravilla de compañía.
+
+
+
+
+
