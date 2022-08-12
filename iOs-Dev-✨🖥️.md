@@ -34,7 +34,16 @@ ___
 
 
 
-##### El corporativo innombrable (guiño, guiño...) hahaha, acuérdate que por políticas de esta compañia no podemos mencionarla en nuestras vacantes, pero te garantizo que estarás enamoradx de la maravilla de compañía.
+El corporativo innombrable (guiño, guiño...) hahaha, acuérdate que por políticas de esta compañia no podemos mencionarla en nuestras vacantes, pero te garantizo que estarás enamoradx de la maravilla de compañía.
+
+
+### How to apply?
+___
+
+📄 Llena este [form para aplicar a la posión de iOs Dev]() 🖥️💛
+
+O si te parece más sencillo:
+👉 Mándame tu CV a: jessica.paredes@coppel.com
 
 
 
