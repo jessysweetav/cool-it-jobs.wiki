@@ -14,4 +14,21 @@ ON-SITE 🇲🇽🌮 :
 
 REMOTE POSITIONS:
 
-● 🌈 [Sr Solutions Architect](https://github.com/jessysweetav/cool-it-jobs/wiki/) 👩🏻‍💻✨
+● 🌈 [Sr Solutions Architect](https://github.com/jessysweetav/cool-it-jobs/wiki/Solution-Architect-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BC%E2%9C%A8) 👩🏻‍💻✨
+
+
+--------------------------------
+## 💛 Contexto please:
+-------------------
+✅ Dentro de cada posición puedes encontrar la info de la cool company a la cuál aplicas y los beneficios que tendrássss. 💸✨
+
+✅ Mi full time job es con Grupo Coppel, así que la mayoría de posiciones son de esta súper empresa, donde ofrecemos más de 30 prestaciones bien chilas 🤩
+
+✅ También ayudo a algunas otras cool companies a encontrar talento top y todas están alineadas a derechos laborales dignos. Si ves algo que creas que va en contra de los Derechos Humanos, reportamelo :3
+
+✅ Here is a super inclusive place, así que no nos gustan los comentarios discriminatorios de ningún grupo históricamente vulerado. ❌
+
+
+
+                  🏳️‍🌈 Diverse & inclusive recruitment
+
