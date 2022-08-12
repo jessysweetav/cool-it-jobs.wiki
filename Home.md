@@ -6,13 +6,12 @@ These are the cool roles I'm hiring:
 
 ON-SITE 🇲🇽🌮 :
 
-[JR PHP Backend Developer](https://github.com/jessysweetav/cool-it-jobs/wiki/JR-PHP-Backend-Developer-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
+● 🌈 [JR PHP Backend Developer](https://github.com/jessysweetav/cool-it-jobs/wiki/JR-PHP-Backend-Developer-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
-[Mid iOs Dev](https://github.com/jessysweetav/cool-it-jobs/wiki/) 👩🏻‍💻✨
-
-
+● 🌈 [Mid iOs Dev](https://github.com/jessysweetav/cool-it-jobs/wiki/iOs-Dev-%E2%9C%A8%F0%9F%96%A5%EF%B8%8F) 👩🏻‍💻✨
 
 
-Remote positions LATAM:
 
-[SR iOs Dev](https://github.com/jessysweetav/cool-it-jobs/wiki/) 👩🏻‍💻✨
+REMOTE POSITIONS:
+
+● 🌈 [Sr Solutions Architect](https://github.com/jessysweetav/cool-it-jobs/wiki/) 👩🏻‍💻✨
