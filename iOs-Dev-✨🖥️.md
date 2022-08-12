@@ -3,24 +3,18 @@
                          📍 ON-SITE POSITION: MÉXICO: CDMX, GDL, MTY o Culiacán.
 
 ### ¿Qué ofertamos?
+___
 
-ñlkdsfñlds
-ñlkdskd
-ñldkñldfs
+
 
 ### ¿Qué harás?
-
-lkñdsñldsk
-
-ñlskfdñlkd
+___
 
 
 ### ¿Qué buscamos?
 ___
 
-Holi holi
 
-holi
 
 
 ### About the company that will hire you:
