@@ -1,14 +1,19 @@
 # ✨ Crack iOs Dev ✨🖥️
 
-### ¿Qué ofertamos?
-____
+                  📍 ON-SITE POSITION: MÉXICO: CDMX, GDL, MTY o Culiacán.
 
+#### ¿Qué ofertamos?
 
-
+ñlkdsfñlds
+ñlkdskd
+ñldkñldfs
 
 ### ¿Qué harás?
 
-____
+lkñdsñldsk
+
+ñlskfdñlkd
+
 
 ### ¿Qué buscamos?
 
