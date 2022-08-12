@@ -30,5 +30,5 @@ REMOTE POSITIONS:
 
 
 
-                  🏳️‍🌈 Diverse & inclusive recruitment
+                                         🏳️‍🌈 Diverse & inclusive recruitment
 
