@@ -5,6 +5,36 @@
 ### ¿Qué ofertamos?
 ___
 
+🌴 Vacaciones: 7 días tu primer año, aumentas dos días cada año.
+
+🔐 Seguro de vida: La suma asegurada es equivalente a 150 salarios mínimos mensuales*
+<!-- ###### Aplicable a partir de tus primeros dos años con el equipo :)-->
+
+🩺 Seguro de Gastos Médicos Menores.
+
+👩🏻‍⚕️ Club de Protección Familiar: Que incluye asesoría jurídica, psicológica, médica y nutricional ✨ asistencia vía, cobertura funeraria.
+
+
+🚴🏻‍♀️ Wellness: Actividades culturales y deportivas, app exclusiva para el equipo donde encontrarás actividades súper cool para ejercitarte y mantenerte en foooorma 🏋🏼‍♀️
+
+
+🔖 Beneficios y descuentos exclusivos en tienda: 25% de descuento a todas nuestras tiendas.
+
+
+🍰 Bithday: Go home early. Te queremos festejar en el trabajo, pero sabemos que tienes seres queridos con quienes compartir tu día. Así que te damos medio día de cumple para irte temprano o entrar tarde.
+
+🎅🏽 Aguinaldo: En tu año 0 tendrás lo proporcional a 15 días, año 1, 22.5 días, año 2, 30 días de aguinaldo.
+
+
+💰 Fondo de ahorro: Por cada peso que tú aportes, esta cool company aportará un peso más.
+
+💸 Reparto de utilidades (PTU): Cada año te damos una parte proporcional a las ganancias del equipo e imagínate que facturamos aprox 188,500.0 millones de pesos MXN anuales 🤑
+
+👨🏼‍🎓 Becas: A partir de tu primer año con nosotrxs, si decides estudiar alguna maestría, otra ingeniería, algún idioma, la empresa se hace cargo desde el 50% al 80% de tus gastos de estudio.
+
+👩🏻‍💻 Tech Academy: Más de 7,000 cursos y certificaciones para todxs lxs desarrolladorxs. 🔥
+
+Y máaaaaaaaaaaaaaasss... haha
 
 
 ### ¿Qué harás?
@@ -16,13 +46,12 @@ ___
 
 
 
-
 ### About the company that will hire you:
 ___
 
 📱 Constantemente trabajando en la transformación digital y en políticas de integración, retención y justa compensación del Talento Tech.
 
-🏃🏻‍♀️ Agile environment. SCRUM.
+🏃🏻‍♀️ Agile environment. SCRUM Methodology.
 
 🏁 Planes de carrera estructurados y personalizados.
 
