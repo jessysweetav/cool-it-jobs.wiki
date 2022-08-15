@@ -5,12 +5,7 @@
 ### ¿Qué ofertamos?
 ___
 
-🌴 Vacaciones: 7 días tu primer año, aumentas dos días cada año.
-
-🔐 Seguro de vida: La suma asegurada es equivalente a 150 salarios mínimos mensuales*
-<!-- ###### Aplicable a partir de tus primeros dos años con el equipo :)-->
-
-🩺 Seguro de Gastos Médicos Menores.
+👩🏻‍💻 Tech Academy: Más de 7,000 cursos y certificaciones para todxs lxs desarrolladorxs que formen parte de nuestro equipo! 🔥
 
 👩🏻‍⚕️ Club de Protección Familiar: Que incluye asesoría jurídica, psicológica, médica y nutricional ✨ asistencia vía, cobertura funeraria.
 
@@ -25,6 +20,12 @@ ___
 
 🎅🏽 Aguinaldo: En tu año 0 tendrás lo proporcional a 15 días, año 1, 22.5 días, año 2, 30 días de aguinaldo.
 
+🌴 Vacaciones: 7 días tu primer año, aumentas dos días cada año.
+
+🔐 Seguro de vida: La suma asegurada es equivalente a 150 salarios mínimos mensuales
+
+
+🩺 Seguro de Gastos Médicos Menores.
 
 💰 Fondo de ahorro: Por cada peso que tú aportes, esta cool company aportará un peso más.
 
@@ -32,14 +33,15 @@ ___
 
 👨🏼‍🎓 Becas: A partir de tu primer año con nosotrxs, si decides estudiar alguna maestría, otra ingeniería, algún idioma, la empresa se hace cargo desde el 50% al 80% de tus gastos de estudio.
 
-👩🏻‍💻 Tech Academy: Más de 7,000 cursos y certificaciones para todxs lxs desarrolladorxs. 🔥
 
-Y máaaaaaaaaaaaaaasss... haha
+
+Y máaaaaaaaaass... haha
 
 
 ### ¿Qué harás?
 ___
 
+ ● 
 
 ### ¿Qué buscamos?
 ___
