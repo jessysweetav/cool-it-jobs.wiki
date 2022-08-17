@@ -48,17 +48,17 @@ ___
 
 🟠 Experiencia sólida en Swift
 
-🟠 Experiencia con implementación de bibliotecas y API de terceros
+👉🏼 Experiencia con implementación de bibliotecas y API de terceros
 
-🟠 Entendimiento general de principios de UI
+✨ Entendimiento general de principios de UI
 
-🟠 Experiencia y desarrollo usando arquitecturas como MVVM o VIPER
+👉🏼 Experiencia y desarrollo usando arquitecturas como MVVM o VIPER
 
-🙍🏻‍♀️ Entendimiento de concurrencia/multithreading
+✨ Entendimiento de concurrencia/multithreading
 
-🙍🏻‍♀️ Experiencia manejando GIT (commit, pull, push, etc)
+👉🏼 Experiencia manejando GIT (commit, pull, push, etc)
 
-🙍🏻‍♀️ Conocimiento en el SDK de desarrollo de iOS
+✨ Conocimiento en el SDK de desarrollo de iOS
 
 🙍🏻‍♀️ Conocimiento de Notification patterns
 
@@ -71,7 +71,7 @@ Conocimiento de Singleton
 
 Conocimiento de Delegate
 
-Experiencia trabajando con metodologías agiles (Scrumm)
+Experiencia trabajando con metodologías agiles (Scrum)
 
 Conocimiento de CI/CD
 
