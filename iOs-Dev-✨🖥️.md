@@ -2,8 +2,17 @@
 
                          📍 ON-SITE POSITION: MÉXICO: CDMX, GDL, MTY o Culiacán.
 
-### ¿Qué ofertamos?
+## ¿Qué ofertamos?
 ___
+
+🔐 Seguro de vida: La suma asegurada es equivalente a 150 salarios mínimos mensuales
+
+
+🩺 Seguro de Gastos Médicos Menores.
+
+💰 Fondo de ahorro: Por cada peso que tú aportes, esta cool company aportará un peso más.
+
+💸 Reparto de utilidades (PTU): Cada año te damos una parte proporcional a las ganancias del equipo e imagínate que facturamos aprox 188,500.0 millones de pesos MXN anuales 🤑
 
 👩🏻‍💻 Tech Academy: Más de 7,000 cursos y certificaciones para todxs lxs desarrolladorxs que formen parte de nuestro equipo! 🔥
 
@@ -22,33 +31,55 @@ ___
 
 🌴 Vacaciones: 7 días tu primer año, aumentas dos días cada año.
 
-🔐 Seguro de vida: La suma asegurada es equivalente a 150 salarios mínimos mensuales
-
-
-🩺 Seguro de Gastos Médicos Menores.
-
-💰 Fondo de ahorro: Por cada peso que tú aportes, esta cool company aportará un peso más.
-
-💸 Reparto de utilidades (PTU): Cada año te damos una parte proporcional a las ganancias del equipo e imagínate que facturamos aprox 188,500.0 millones de pesos MXN anuales 🤑
 
 👨🏼‍🎓 Becas: A partir de tu primer año con nosotrxs, si decides estudiar alguna maestría, otra ingeniería, algún idioma, la empresa se hace cargo desde el 50% al 80% de tus gastos de estudio.
 
 
+Y máaaaaaaaaass... haha son un bueeen, oye jajaja
 
-Y máaaaaaaaaass... haha
 
-
-### ¿Qué harás?
+## ¿Qué harás?
 ___
 
  ● 
 
-### ¿Qué buscamos?
+## ¿Qué buscamos?
 ___
 
+🟠 Experiencia sólida en Swift
+
+🟠 Experiencia con implementación de bibliotecas y API de terceros
+
+🟠 Entendimiento general de principios de UI
+
+🟠 Experiencia y desarrollo usando arquitecturas como MVVM o VIPER
+
+🙍🏻‍♀️ Entendimiento de concurrencia/multithreading
+
+🙍🏻‍♀️ Experiencia manejando GIT (commit, pull, push, etc)
+
+🙍🏻‍♀️ Conocimiento en el SDK de desarrollo de iOS
+
+🙍🏻‍♀️ Conocimiento de Notification patterns
 
 
-### About the company that will hire you:
+
+## Nice to have 😉
+___
+
+Conocimiento de Singleton
+
+Conocimiento de Delegate
+
+Experiencia trabajando con metodologías agiles (Scrumm)
+
+Conocimiento de CI/CD
+
+Server-client con servicios (HTTP, AJAX, REST, JSON, WebServices)
+
+
+
+## About the company that will hire you:
 ___
 
 📱 Constantemente trabajando en la transformación digital y en políticas de integración, retención y justa compensación del Talento Tech.
@@ -70,7 +101,7 @@ ___
 El corporativo innombrable (guiño, guiño...) hahaha, acuérdate que por políticas de esta compañia no podemos mencionarla en nuestras vacantes, pero te garantizo que estarás enamoradx de la maravilla de compañía.
 
 
-### How to apply?
+## How to apply?
 ___
 
 📄 Llena este [form para aplicar a la posión de iOs Dev]() 🖥️💛
