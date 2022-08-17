@@ -34,13 +34,9 @@ ___
 👨🏼‍🎓 Becas: A partir de tu primer año con nosotrxs, si decides estudiar alguna maestría, otra ingeniería, algún idioma, la empresa se hace cargo desde el 50% al 80% de tus gastos de estudio.
 
 
-Y máaaaaaaaaass... haha son un bueeen, oye jajaja
+Y máaaaaaaaaass...
 
 
-## ¿Qué harás?
-___
-
- ● 
 
 ## ¿Qué buscamos?
 ___
@@ -95,7 +91,7 @@ El corporativo innombrable (guiño, guiño...) hahaha, acuérdate que por polít
 ## How to apply?
 ___
 
-📄 Llena este [form para aplicar a la posión de iOs Dev]() 🖥️💛
+📄 Llena este [form para aplicar a la posión de Jr PHP Dev]() 🖥️💛
 
 O si te parece más sencillo:
 👉 Mándame tu CV a: jessica.paredes@coppel.com
