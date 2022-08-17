@@ -55,23 +55,23 @@ ___
 ## ¿Qué buscamos?
 ___
 
-Experiencia +5 años como arquitectx de Soluciones de software en la nube, AWS, GCP, Azure o Google Cloud.
+☁️ Experiencia +5 años como arquitectx de Soluciones de software en la nube, AWS, GCP, Azure o Google Cloud.
 
- Experiencia liderando equipos técnicos de trabajo. 
-
-
-Conocimiento de modelos de gobernabilidad (TOGAF, ITIL, COBIT). 
-
-Manejo de entornos de virtualización, VMWARE o Cloud (AWS, GCP, Azure, OpenStack). 
+👩🏼‍🏭 Experiencia liderando equipos técnicos de trabajo. 
 
 
-Conocimiento en entornos cloud y conceptos relacionados (IaaS, PaaS, SaaS)*. 
+📋 Conocimiento de modelos de gobernabilidad (TOGAF, ITIL, COBIT). 
 
-Experiencia con BBDD (Oracle, MySQL, MS SQL Server). 
+✨ Manejo de entornos de virtualización, VMWARE o Cloud (AWS, GCP, Azure, OpenStack). 
 
-Experiencia con AppServers y WebServers * (WebSphere, Weblogic, JBoss, apache, tomcat, IHS, IIS). 
 
-Experiencia con diseño de entornos para microservicios y dockers *(kubernetes o equivalente).
+☁️ Conocimiento en entornos cloud y conceptos relacionados (IaaS, PaaS, SaaS)*. 
+
+📊 Experiencia con BBDD (Oracle, MySQL, MS SQL Server). 
+
+✨ Experiencia con AppServers y WebServers * (WebSphere, Weblogic, JBoss, apache, tomcat, IHS, IIS). 
+
+🐳 Experiencia con diseño de entornos para microservicios y dockers *(kubernetes o equivalente).
 
 
 
@@ -116,7 +116,7 @@ El corporativo innombrable (guiño, guiño...) hahaha, acuérdate que por polít
 ## How to apply?
 ___
 
-📄 Llena este [form para aplicar a la posión de iOs Dev]() 🖥️💛
+📄 Llena este [form para aplicar a la posión de Solution Architect]() 🖥️💛
 
 O si te parece más sencillo:
 👉 Mándame tu CV a: jessica.paredes@coppel.com
