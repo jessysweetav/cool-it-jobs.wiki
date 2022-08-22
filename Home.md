@@ -12,11 +12,14 @@ ON-SITE 🇲🇽🌮 :
 
 ● 🌈 [Tester](https://github.com/jessysweetav/cool-it-jobs/wiki/Tester-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
+● 🌈 [Gerencia Tech: Monterrey](https://github.com/jessysweetav/cool-it-jobs/wiki/Gerencia-Tech-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
 
 Remote positions LATAM:
 
 ● 🌈 [Sr Solution Architec](https://github.com/jessysweetav/cool-it-jobs/wiki/Solution-Architect-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BC%E2%9C%A8) 👩🏻‍💻✨
+
+● 🌈 [Sr Frontend Dev](https://github.com/jessysweetav/cool-it-jobs/wiki/Sr-Frontend-Dev-%E2%9C%A8%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%F0%9F%92%9C) 👩🏻‍💻✨
 
 
 --------------------------------
