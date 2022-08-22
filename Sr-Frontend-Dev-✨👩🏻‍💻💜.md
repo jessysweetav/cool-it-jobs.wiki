@@ -67,7 +67,7 @@ ___
 🏃🏻‍♀️ Agile environment. 
 
 
-📍 Basada en Monterrey, busca hacer procesos remotos.
+📍 Basada en Monterrey.
 
 
 
