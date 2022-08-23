@@ -75,7 +75,7 @@ ___
 ## How to apply?
 ___
 
-📄 Llena este [form para aplicar a la posión de Sr Frontend Dev]() 🖥️💛
+📄 Llena este [form para aplicar a la posión de Sr Frontend Dev](https://forms.gle/RUNLeGkA3tCTis957) 🖥️💛
 
 O si te parece más sencillo:
 👉 Mándame tu CV a mi [LinkedIn](https://www.linkedin.com/in/jessicagallardo97)

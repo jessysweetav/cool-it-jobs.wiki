@@ -85,7 +85,7 @@ ___
 ## How to apply?
 ___
 
-📄 Llena este [form para aplicar a la posión de Gerencia Tech]() 🖥️💛
+📄 Llena este [form para aplicar a la posión de Gerencia Tech](https://forms.gle/1NDtH29DGdPSQoaZ8) 🖥️💛
 
 O si te parece más sencillo:
 👉 Mándame tu CV a mi [LinkedIn](https://www.linkedin.com/in/jessicagallardo97)

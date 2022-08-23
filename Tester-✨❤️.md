@@ -102,7 +102,7 @@ El corporativo innombrable (guiño, guiño...) hahaha, acuérdate que por polít
 ## How to apply?
 ___
 
-📄 Llena este [form para aplicar a la posión de tester]() 🖥️💛
+📄 Llena este [form para aplicar a la posión de tester](https://forms.gle/zac53Yp8s1q46RK16) 🖥️💛
 
 O si te parece más sencillo:
 👉 Mándame tu CV a: jessica.paredes@coppel.com
