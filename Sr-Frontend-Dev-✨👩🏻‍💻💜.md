@@ -39,9 +39,9 @@ ___
 ## ¿Qué buscamos?
 ___
 
-🟠 +2 años de experiencia en React framework
+🟠 +3 años de experiencia en React framework
 
-👉🏼 +2 años de experiencia con Typescript
+👉🏼 +3 años de experiencia con Typescript
 
 ✨ Entendimiento general de principios de UI
 
