@@ -1,6 +1,6 @@
  ✨ Sr Frontend Dev ✨🖥️
 
-                         📍 REMOTE POSITION
+                         📍 REMOTE POSITION: LATAM
 
 ## ¿Qué ofertamos?
 ___
