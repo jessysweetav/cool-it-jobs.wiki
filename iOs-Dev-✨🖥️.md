@@ -1,6 +1,6 @@
 # ✨ Crack iOs Dev ✨🖥️
 
-                         📍 ON-SITE POSITION: MÉXICO: CDMX, GDL, MTY o Culiacán.
+                         📍 REMOTE POSITION: Apply only in Mexico.
 
 ## ¿Qué ofertamos?
 ___
@@ -38,21 +38,16 @@ ___
 Y máaaaaaaaaass... haha son un bueeen, oye jajaja
 
 
-## ¿Qué harás?
-___
-
- ● 
-
 ## ¿Qué buscamos?
 ___
 
-🟠 Experiencia sólida en Swift
+🟠 +2 años de experiencia sólida en Swift
 
 👉🏼 Experiencia con implementación de bibliotecas y API de terceros
 
 ✨ Entendimiento general de principios de UI
 
-👉🏼 Experiencia y desarrollo usando arquitecturas como MVVM o VIPER
+👉🏼 +1 año de experiencia y desarrollo usando arquitecturas como MVVM o VIPER
 
 ✨ Entendimiento de concurrencia/multithreading
 
