@@ -4,25 +4,26 @@
 
 These are the cool roles I'm hiring:
 
-ON-SITE 🇲🇽🌮 :
+OPEN OPORTUNITIES 🌮 :
+
+● 🌈 [REMOTE: Sr Frontend Dev](https://github.com/jessysweetav/cool-it-jobs/wiki/Sr-Frontend-Dev-%E2%9C%A8%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%F0%9F%92%9C) 👩🏻‍💻✨
 
 ● 🌈 [JR PHP Backend Developer: Culiacán](https://github.com/jessysweetav/cool-it-jobs/wiki/JR-PHP-Backend-Developer-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
-● 🌈 [Desarrollador Java: Querétaro](https://github.com/jessysweetav/cool-it-jobs/wiki/Java-Dev-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
-
-● 🌈 [Tester: Culiacán](https://github.com/jessysweetav/cool-it-jobs/wiki/Tester-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
 ● 🌈 [Gerencia Tech: Monterrey](https://github.com/jessysweetav/cool-it-jobs/wiki/Gerencia-Tech-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
 
 
-Remote positions:
+Closed:
 
 ● 🌈 [iOs Dev](https://github.com/jessysweetav/cool-it-jobs/wiki/iOs-Dev-%E2%9C%A8%F0%9F%96%A5%EF%B8%8F) 👩🏻‍💻✨
 
 ● 🌈 [Sr Solution Architec](https://github.com/jessysweetav/cool-it-jobs/wiki/Solution-Architect-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BC%E2%9C%A8) 👩🏻‍💻✨
 
-● 🌈 [Sr Frontend Dev](https://github.com/jessysweetav/cool-it-jobs/wiki/Sr-Frontend-Dev-%E2%9C%A8%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%F0%9F%92%9C) 👩🏻‍💻✨
+● 🌈 [Desarrollador Java: Querétaro](https://github.com/jessysweetav/cool-it-jobs/wiki/Java-Dev-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
+
+● 🌈 [Tester: Culiacán](https://github.com/jessysweetav/cool-it-jobs/wiki/Tester-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
 
 --------------------------------
