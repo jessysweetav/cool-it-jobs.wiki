@@ -7,12 +7,18 @@ These are the cool roles I'm hiring:
 OPEN OPORTUNITIES 🌮 :
 
 
-● 🌈 [PHP Developer | MTY ](https://github.com/jessysweetav/cool-it-jobs/wiki/JR-PHP-Backend-Developer-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
+● 🌈 [.Net Dev | MTY](https://github.com/jessysweetav/cool-it-jobs/wiki/.Net-Developer-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
-● 🌈 [Java Developer | MTY](https://github.com/jessysweetav/cool-it-jobs/wiki/Java-Dev-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
+● 🌈 [Java Dev | MTY](https://github.com/jessysweetav/cool-it-jobs/wiki/Java-Dev-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
+
+
+● 🌈 [PHP Dev | MTY ](https://github.com/jessysweetav/cool-it-jobs/wiki/JR-PHP-Backend-Developer-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
 ● 🌈 [QA Tester | MTY](https://github.com/jessysweetav/cool-it-jobs/wiki/Tester-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
+● 🌈 [Linux Admin | MTY & GDL ](https://github.com/jessysweetav/cool-it-jobs/wiki/Linux-Admin-%E2%9C%A8%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB) 👩🏻‍💻✨
+
+● 🌈 [Tech Lead | MTY](https://github.com/jessysweetav/cool-it-jobs/wiki/Tech-Lead-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BC%E2%9C%A8) 👩🏻‍💻✨
 
 ● 🌈 [Sr React Dev | Remote LATAM](https://github.com/jessysweetav/cool-it-jobs/wiki/Sr-Frontend-Dev-%E2%9C%A8%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%F0%9F%92%9C) 👩🏻‍💻✨
 
