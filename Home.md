@@ -12,7 +12,7 @@ OPEN OPORTUNITIES 🌮 :
 ● 🌈 [Java Dev | MTY](https://github.com/jessysweetav/cool-it-jobs/wiki/Java-Dev-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
 
-● 🌈 [PHP Dev | MTY ](https://github.com/jessysweetav/cool-it-jobs/wiki/JR-PHP-Backend-Developer-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
+● 🌈 [PHP Dev | MTY ](https://github.com/jessysweetav/cool-it-jobs/wiki/PHP-Developer-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
 ● 🌈 [QA Tester | MTY](https://github.com/jessysweetav/cool-it-jobs/wiki/Tester-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
