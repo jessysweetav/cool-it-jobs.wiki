@@ -1,6 +1,6 @@
- Jr PHP Dev ✨🖥️
+Java Dev ✨🖥️
 
-                         📍 ON-SITE POSITION: MÉXICO:  Querétaro.
+                         📍 ON-SITE POSITION: MÉXICO:  Monterrey.
 
 ## ¿Qué ofertamos?
 ___
@@ -15,7 +15,7 @@ ___
 
 👩🏻‍💻 Tech Academy: Más de 7,000 cursos y certificaciones para todxs lxs desarrolladorxs que formen parte de nuestro equipo! 🔥
 
-👩🏻‍⚕️ Club de Protección Familiar: Que incluye asesoría jurídica, psicológica, médica y nutricional ✨ asistencia vía, cobertura funeraria.
+👩🏻‍⚕️ Club de Protección Familiar: Que incluye asesoría jurídica, psicológica, médica y nutricional ✨ asistencia vial, cobertura funeraria.
 
 
 🚴🏻‍♀️ Wellness: Actividades culturales y deportivas, app exclusiva para el equipo donde encontrarás actividades súper cool para ejercitarte y mantenerte en foooorma 🏋🏼‍♀️
@@ -36,15 +36,27 @@ ___
 
 Y máaaaaaaaaass...
 
+## Tus retos como parte del equipo serán:
+____
+
+• Implementar los procesos y estándares establecidos a través de componentes desarrollo de software para entregar productos de calidad.
+
+• Documentar el código y las clases (en las líneas de código), con la finalidad de que pueda ser interpretado y utilizado por quien lo requiera para cubrir la necesidad requerida del Cliente.
+
+• Asegurarse que la solución desarrollada cubre al 100% los requerimientos para cumplir con lo que el Cliente solicita.
+
+• Realizar pruebas unitarias de las soluciones desarrolladas para validar los requerimientos asignados y mitigar posibles incidencias.
+
+• Realizar pruebas cruzadas de código cumpliendo con el check list del desarrollo para entregar porductos apegados a los estándares y calidad requerida.
+
 
 
 ## ¿Qué buscamos?
 ___
 
-
 ✨ +2 years of experience with JavaFX
 
-✨ Experiencia utilizando Spring framework
+✨ Experiencia utilizando Springboot framework
 
 👉 Conocimiento y experiencia con JSON
 
@@ -56,7 +68,7 @@ ___
 
 ✨ Experiencia utilizando MVC
 
-✨ Experiencia con Apache Maven
+✨ Experiencia con Openshift
 
 ✨ Experiencia utilizando gestores de versiones con Git.
 
@@ -68,9 +80,18 @@ ___
 ## Nice to have 😉
 ___
 
-✨ Experiencia en el ramo financiero ✨
+• Conocimiento en NodeJS
 
-Experiencia trabajando con metodologías agiles (Scrum)
+• Manejo de eXpress Framework
+
+• Mecanismos de autorización de aplicaciones (Oauth y JWT).
+
+• Patrones de arquitectura (Clean architecture, Microservicios, MVC,DDD, TDD, EDD, etc)
+
+• Conocimiento de IntelliJ
+
+
+• Conocimiento de bases de datos: MongoDB, Maria DB
 
 
 
@@ -99,7 +120,7 @@ El corporativo innombrable (guiño, guiño...) hahaha, acuérdate que por polít
 ## How to apply?
 ___
 
-📄 Llena este [form para aplicar a la posión de Java Dev en Querétaro](https://forms.gle/8M6GExeh7xNS5Q7u9) 🖥️💛
+📄 Llena este [form para aplicar a la posión de Java Dev en MTY ](https://forms.gle/T4KxLv32njU54HZ37) 🖥️💛
 
 O si te parece más sencillo:
 👉 Mándame tu CV a: jessica.paredes@coppel.com

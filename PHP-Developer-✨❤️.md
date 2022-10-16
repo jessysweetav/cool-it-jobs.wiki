@@ -1,6 +1,6 @@
-# Jr PHP Dev ✨🖥️
+# PHP Dev ✨🖥️
 
-                         📍 ON-SITE POSITION: MÉXICO:  Culiacán.
+                         📍 ON-SITE POSITION: MÉXICO:  Monterrey
 
 ## ¿Qué ofertamos?
 ___
@@ -37,17 +37,31 @@ ___
 Y máaaaaaaaaass...
 
 
+## Tus retos como parte del equipo serán:
+
+___
+
+• Implementar los procesos y estándares establecidos a través de componentes desarrollo de software para entregar productos de calidad.
+
+• Documentar el código y las clases (en las líneas de código), con la finalidad de que pueda ser interpretado y utilizado por quien lo requiera para cubrir la necesidad requerida del Cliente.
+
+• Asegurarse que la solución desarrollada cubre al 100% los requerimientos para cumplir con lo que el Cliente solicita.
+
+• Realizar pruebas unitarias de las soluciones desarrolladas para validar los requerimientos asignados y mitigar posibles incidencias.
+
+• Realizar pruebas cruzadas de código cumpliendo con el check list del desarrollo para entregar porductos apegados a los estándares y calidad requerida.
+
 
 ## ¿Qué buscamos?
 ___
 
-🧠 1 año de experiencia desarrollando en PHP
+🧠 +2 año de experiencia desarrollando en PHP
 
-💡 Experiencia con bases de datos como: MySQL, SQLServer o Postgres
+🐳 Experiencia con contenedores: Kubernetes, Docker
+
+💡 +2 años de experiencia con bases de datos SQL (Postgres, MySQL o SQLServer)
 
 ✨ Gestión de versiones con GIT
-
-✨ Manejo de Angular
 
 ✨ Conocimiento de C#, C++
 
@@ -58,11 +72,18 @@ ___
 ## Nice to have 😉
 ___
 
-Conocimiento en desarrollo de escritorio.
+• Manejo de eXpress Framework
 
-Conocimiento en desarrollo web.
+• Mecanismos de autorización de aplicaciones (Oauth y JWT)
 
-Experiencia trabajando con metodologías agiles (Scrum)
+• Patrones de arquitectura (Clean architecture, Microservicios, MVC,DDD, TDD, EDD, etc)
+
+• Conocimiento de IntelliJ
+
+• Experiencia con openshift
+
+• Conocimiento de bases de datos: MongoDB, Maria DB
+
 
 
 
@@ -91,7 +112,7 @@ El corporativo innombrable (guiño, guiño...) hahaha, acuérdate que por polít
 ## How to apply?
 ___
 
-📄 Llena este [form para aplicar a la posión de Jr PHP Dev](https://forms.gle/Qs89GjVaP2fzxFu18) 🖥️💛
+📄 Llena este [form para aplicar a la posión de PHP Dev](https://forms.gle/T4KxLv32njU54HZ37) 🖥️💛
 
 O si te parece más sencillo:
 👉 Mándame tu CV a: jessica.paredes@coppel.com

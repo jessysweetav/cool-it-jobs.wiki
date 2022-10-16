@@ -1,6 +1,6 @@
 # Tech Lead ✨🖥️
 
-                         📍 ON-SITE POSITION: GDL, CDMX, Culiacán, MTY o QRO.
+                         📍 ON-SITE POSITION: Monterrey
 
 ## ¿Qué ofertamos?
 ___
@@ -17,7 +17,7 @@ ___
 
 👩🏻‍💻 Tech Academy: Más de 7,000 cursos y certificaciones para todxs lxs desarrolladorxs que formen parte de nuestro equipo! 🔥
 
-👩🏻‍⚕️ Club de Protección Familiar: Que incluye asesoría jurídica, psicológica, médica y nutricional ✨ asistencia vía, cobertura funeraria.
+👩🏻‍⚕️ Club de Protección Familiar: Que incluye asesoría jurídica, psicológica, médica y nutricional ✨ asistencia vial, cobertura funeraria.
 
 
 🚴🏻‍♀️ Wellness: Actividades culturales y deportivas, app exclusiva para el equipo donde encontrarás actividades súper cool para ejercitarte y mantenerte en foooorma 🏋🏼‍♀️
@@ -44,9 +44,9 @@ Y máaaaaaaaaass...
 ## ¿Qué buscamos?
 ___
 
-☁️ Experiencia +3 años con software en la nube, AWS, GCP, Azure o Google Cloud.
++3 de experiencia en desarrollo y/o arquitectura de software
 
-👩🏼‍🏭 Experiencia liderando equipos técnicos de trabajo. 
+👩🏼‍🏭 Experiencia liderando equipos técnicos de desarrollo
 
 📋 Experiencia en paradigmas de programación.
 
@@ -65,12 +65,11 @@ ___
 ## Nice to have 😉
 ___
 
-✨ Experiencia en programación Mobile (Kotlin y/o Swift)
+Experiencia en desarrollo mobile.
 
-✨ Experiencia en microservicios.
+☁️ Experiencia +3 años con software en la nube, AWS, GCP, Azure o Google Cloud.
 
 ✨ Experiencia en implementacion de proyectos de Infraestructura medio/grande en clientes relevantes, con preferencia en Industria financiara y retail. 
-
 
 ✨ Experiencia trabajando con metodologías agiles (Scrum)
 

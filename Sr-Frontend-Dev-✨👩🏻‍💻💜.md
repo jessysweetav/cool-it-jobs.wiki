@@ -8,7 +8,7 @@ ___
 💰 Rango salarial: $44,000 - $74,000 brutos, según seniority.
 
 
-⌚ Súpeeeer flex-time, te gusta trabajar a tu ritmo? Here is the place! F(horario abierto para trabajar)
+⌚ Súpeeeer flex-time, te gusta trabajar a tu ritmo? Here is the place! (horario abierto para trabajar)
 
 🔐 Seguro de vida
 

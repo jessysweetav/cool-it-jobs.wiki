@@ -1,6 +1,6 @@
  # Tester ✨🖥️
 
-                         📍 ON-SITE POSITION: MÉXICO:  Culiacán.
+                         📍 ON-SITE POSITION: MÉXICO:  Monterrey.
 
 ## ¿Qué ofertamos?
 ___
@@ -17,7 +17,7 @@ ___
 
 👩🏻‍💻 Tech Academy: Más de 7,000 cursos y certificaciones para todxs lxs desarrolladorxs que formen parte de nuestro equipo! 🔥
 
-👩🏻‍⚕️ Club de Protección Familiar: Que incluye asesoría jurídica, psicológica, médica y nutricional ✨ asistencia vía, cobertura funeraria.
+👩🏻‍⚕️ Club de Protección Familiar: Que incluye asesoría jurídica, psicológica, médica y nutricional ✨ asistencia vial, cobertura funeraria.
 
 
 🚴🏻‍♀️ Wellness: Actividades culturales y deportivas, app exclusiva para el equipo donde encontrarás actividades súper cool para ejercitarte y mantenerte en foooorma 🏋🏼‍♀️
@@ -39,25 +39,32 @@ ___
 Y máaaaaaaaaass... haha son un bueeen, oye jajaja
 
 
-## ¿Qué harás?
+## Tus retos como parte del equipo serán:
 ___
 
- ● Diseño y ejecución de casos de prueba
+• Identificar los requerimientos iniciales y documentación existente para analizar la información a reutilizar y/o a utilizar.
 
- ● Automatizar pruebas
+• Generar la documentación necesaria para ejecutar las pruebas, para contar con un análisis a detalle de los requerimientos de prueba.
 
- ● Pruebas manuales
+• Asegurar la calidad en los sistemas a través de las pruebas para garantizar que cada uno de los requerimientos iniciales fueron cubiertos y encontrar la mayor cantidad de defectos posibles.
+
+• Mejores prácticas y metodologías de QA software.
+
+
 
 ## ¿Qué buscamos?
 ___
 
-🧠 1 año de experiencia en puestos similares de desarrollo o testeo
 
-💡 Experiencia con bases de datos como: MySQL, SQLServer o Postgres
+•  Diseño y ejecución de casos de prueba
 
-✨ Herramientas de automatización de pruebas (más de un año)
+• +1 año de experiencia en pruebas manuales.
 
-✨ Gestión de versiones con GIT
+• Conocimiento en pruebas automatizadas.
+
+• Ejecución de pruebas funcionales, regresión, backend, smoke. 
+
+• Manejadores de Base de Datos como SQLServer, Postgresql, MySQL.
 
 
 
@@ -102,7 +109,7 @@ El corporativo innombrable (guiño, guiño...) hahaha, acuérdate que por polít
 ## How to apply?
 ___
 
-📄 Llena este [form para aplicar a la posión de tester](https://forms.gle/zac53Yp8s1q46RK16) 🖥️💛
+📄 Llena este [form para aplicar a la posión de Tester en MTY](https://forms.gle/zac53Yp8s1q46RK16) 🖥️💛
 
 O si te parece más sencillo:
 👉 Mándame tu CV a: jessica.paredes@coppel.com
