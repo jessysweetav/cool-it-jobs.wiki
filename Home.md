@@ -14,13 +14,15 @@ OPEN OPORTUNITIES 🌮 :
 
 ● 🌈 [PHP Dev | MTY ](https://github.com/jessysweetav/cool-it-jobs/wiki/PHP-Developer-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
+● 🌈 [Front End Dev | MTY ](https://github.com/jessysweetav/cool-it-jobs/wiki/Front-End-Dev-%E2%9C%A8%F0%9F%96%A5%EF%B8%8F) 👩🏻‍💻✨
+
 ● 🌈 [QA Tester | MTY](https://github.com/jessysweetav/cool-it-jobs/wiki/Tester-%E2%9C%A8%E2%9D%A4%EF%B8%8F) 👩🏻‍💻✨
 
 ● 🌈 [Linux Admin | MTY & GDL ](https://github.com/jessysweetav/cool-it-jobs/wiki/Linux-Admin-%E2%9C%A8%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB) 👩🏻‍💻✨
 
 ● 🌈 [Tech Lead | MTY](https://github.com/jessysweetav/cool-it-jobs/wiki/Tech-Lead-%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BC%E2%9C%A8) 👩🏻‍💻✨
 
-● 🌈 [Sr React Dev | Remote LATAM](https://github.com/jessysweetav/cool-it-jobs/wiki/Sr-Frontend-Dev-%E2%9C%A8%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%F0%9F%92%9C) 👩🏻‍💻✨
+● 🌈 [Sr React Dev | Remote LATAM](https://github.com/jessysweetav/cool-it-jobs/wiki/Sr-React-Dev-%E2%9C%A8%F0%9F%91%A9%F0%9F%8F%BB%E2%80%8D%F0%9F%92%BB%F0%9F%92%9C) 👩🏻‍💻✨
 
 
 Closed:
