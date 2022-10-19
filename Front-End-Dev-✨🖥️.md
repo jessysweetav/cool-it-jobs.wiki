@@ -1,6 +1,6 @@
 # .Front End Dev ✨🖥️
 
-                         📍 ON-SITE POSITION: MÉXICO:  Monterrey
+                         📍 HYBRID POSITION: MÉXICO:  Monterrey
 
 ## ¿Qué ofertamos?
 ___
